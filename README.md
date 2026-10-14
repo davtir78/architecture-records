@@ -8,6 +8,7 @@ A record is a short document, kept beside the system it describes, that says wha
 
 | Template | What it records | File |
 | :--- | :--- | :--- |
+| Integration contract record (ICR) | The agreement behind one integration between systems: parties, pattern and interaction flows, the interface specifications it relies on, data, security, service levels, error handling, change, support and testable acceptance criteria | [templates/integration-contract-record.md](templates/integration-contract-record.md) |
 | Architecture decision record (ADR) | One significant decision: the options, the choice and its consequences | [templates/architecture-decision-record.md](templates/architecture-decision-record.md) |
 | Solution architecture design (SAD) | The design of one system: stakeholders, context, components, runtime behaviour, data, security, deployment, risks | [templates/solution-architecture-design.md](templates/solution-architecture-design.md) |
 | Reference architecture | The shared architecture of a whole domain: layers, product-neutral components, principles, roadmap | [templates/reference-architecture.md](templates/reference-architecture.md) |
@@ -25,12 +26,14 @@ Each template has a JSON Schema for its front matter in [templates/schema/](temp
 
 Copy the template file and replace every `{…}` slot with your own content. Each template has its own rule for sections you do not need:
 
+- **Integration contract record:** keep the headings in order, and write "Not applicable" and why under a required one that does not apply; the optional sections (environments and onboarding, related records, open issues) may be removed, open issues only when none remain. Its front matter has no `template` key; the `icr` key names the version of the format.
 - **Architecture decision record:** remove an optional element you do not use, as its comments say.
 - **Solution architecture design:** keep the numbered headings in order, and write "Not applicable" and why under one that does not apply.
 - **Reference architecture:** keep the headings, and fill each one.
 
 ## Credits
 
+- The ICR template is a draft format (version 0.2) in the spirit of MADR. It does not replace OpenAPI, AsyncAPI or the Open Data Contract Standard: it records the agreement around the interface they describe, and links to them.
 - The decision record template is based on [MADR](https://adr.github.io/madr/) 4.0.0, which is licensed MIT or CC0-1.0, and is used here under its CC0-1.0 option. The evaluation, principle-alignment and governance sections are additions.
 - The SAD template is shaped by the structure of [arc42](https://arc42.org) (Gernot Starke and Peter Hruschka, CC BY-SA 4.0) and the stakeholder-and-concern model of ISO/IEC/IEEE 42010. No text is copied from either.
 
