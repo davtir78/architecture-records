@@ -366,7 +366,7 @@ A reference architecture belongs to a domain, not to one system, so this system 
 | Booking store | Information → Data Definition & Modelling (`data-model`) | Data Storage → Purpose-Built Databases (`purpose-built-db`) |
 | Event stream | Integration → Event Streaming (`event-stream`) | Data Storage → Streaming Broker (`stream-broker`) |
 | Calendar connectors | Integration → Native / Connector Integration (`native-connector`) | — |
-| Notification worker | Integration → Middleware Services (ESB) (`middleware`) | — |
+| Notification worker | Integration → Integration Middleware (`middleware`) | — |
 
 **Gaps.** The availability and booking services are applications rather than integration or data capabilities, so the reference architectures place them only as producers.
 
@@ -380,7 +380,7 @@ A reference architecture belongs to a domain, not to one system, so this system 
 | Widget → Booking API | [Integration API Management (External)](https://www.itarchitecturepatterns.net/patterns/int-api-external) | Callers are browsers on the public internet, outside the trust boundary |
 | Booking domain → consumers | [Integration Event Streaming (Internal)](https://www.itarchitecturepatterns.net/patterns/int-esp-internal) | One booking event feeds several consumers without the domain knowing them |
 | Calendar synchronisation | [Integration Native Connectors (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-native-cloud) | Both providers offer supported APIs and change feeds; a generic layer would add cost, not capability |
-| Notifications | [Integration Middleware Services (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud) | A queue keeps a SaaS provider's outages from reaching bookings |
+| Notifications | [Integration Middleware (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud) | A queue keeps a SaaS provider's outages from reaching bookings |
 
 ### 5.2 API Specifications & Contracts
 

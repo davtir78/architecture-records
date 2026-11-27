@@ -69,7 +69,7 @@ The reference architecture example is not part of this system: a reference archi
 | Widget → Booking API, across the public internet | [Integration API Management (External)](https://www.itarchitecturepatterns.net/patterns/int-api-external) |
 | Booking events inside the platform | [Integration Event Streaming (Internal)](https://www.itarchitecturepatterns.net/patterns/int-esp-internal) |
 | Calendar providers' own APIs and change notifications | [Integration Native Connectors (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-native-cloud) |
-| Email and SMS provider behind a queue | [Integration Middleware Services (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud) |
+| Email and SMS provider behind a queue | [Integration Middleware (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud) |
 
 ## Not yet written
 

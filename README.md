@@ -43,4 +43,4 @@ These files are published from the source of the IT Architecture Patterns site, 
 
 ## Licence
 
-The templates, schemas and worked examples are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0): you may copy, adapt and use them, including commercially, if you give credit to IT Architecture Patterns and say what you changed. The decision record template is also used under MADR's CC0-1.0 option, as credited above.
+The templates, schemas and worked examples are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0): you may copy, adapt and use them, including commercially, if you give credit to David Tirabassi / IT Architecture Patterns and say what you changed. The decision record template is also used under MADR's CC0-1.0 option, as credited above.

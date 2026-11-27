@@ -47,7 +47,7 @@ Every booking, reschedule and cancellation is confirmed to the customer by email
 
 ## Interaction
 
-- Pattern: Integration Middleware Services (Cloud). Booking events reach the worker through a queue fed by a transactional outbox (see the design notes in the [notification requirements](../requirements/notifications.md)), so the provider's availability never affects booking.
+- Pattern: Integration Middleware (Cloud). Booking events reach the worker through a queue fed by a transactional outbox (see the design notes in the [notification requirements](../requirements/notifications.md)), so the provider's availability never affects booking.
 - Direction and trigger: queue to worker to provider, on every booking event and on each reminder's scheduled time; provider to worker for delivery-status callbacks.
 - Volume: typical 3 messages per booking (confirmation email, confirmation SMS, reminder); peak 60 messages per second.
 - Ordering: per booking, a cancellation supersedes any unsent confirmation or reminder for that booking; across bookings, order does not matter.
@@ -140,7 +140,7 @@ The main error, a message given up on 24 hours after it was due (the worker's lo
 - Authorisation: the key is restricted to sending from the platform's verified sender domain and SMS sender id.
 - Transport: TLS 1.2 or later both ways.
 - Network path: outbound through the platform's egress to the provider; webhooks inbound through the API gateway with signature validation.
-- Pattern controls inherited: [Integration Middleware Services (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud); additional controls: SPF, DKIM and DMARC on the sender domain.
+- Pattern controls inherited: [Integration Middleware (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud); additional controls: SPF, DKIM and DMARC on the sender domain.
 
 ## Service levels
 
@@ -201,6 +201,6 @@ Severity levels and response targets: Sev 1 (no messages sending) 15 minutes; Se
 
 ## Related records
 
-- Pattern: [Integration Middleware Services (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud)
+- Pattern: [Integration Middleware (Cloud)](https://www.itarchitecturepatterns.net/patterns/int-middleware-cloud)
 - Decisions: ADR-AB-0006 (hosting and recovery), ADR-AB-0007 (data store: the outbox is a table beside the booking)
 - Requirements: [notifications](../requirements/notifications.md), with the design notes on the outbox
