@@ -98,7 +98,7 @@ Monitors and directs integration asset lifecycles, guaranteeing cataloging, vers
 | COMPONENT | DESCRIPTION | EXAMPLES |
 | :--- | :--- | :--- |
 | **API Developer Portal** | A central web-based hub where internal or external developers can discover, explore, test, and access APIs. Includes documentation, SDKs, and analytics. | Amazon API Gateway Developer Portal (AWS); Azure API Management Developer Portal (Azure); Apigee Integrated Developer Portal (GCP); Backstage, Kong Developer Portal (Open Source / Other) |
-| **Service Catalogue** | Centralized registry cataloging all deployed APIs, microservices, structures, dependencies, versions, and deprecations. | AWS Glue Catalog (AWS); Microsoft Purview Unified Catalog (Azure); GCP Analytics Hub (GCP); Backstage.io, Apicurio Registry (Open Source / Other) |
+| **Service Catalogue** | Centralized registry cataloging all deployed APIs, microservices, structures, dependencies, versions, and deprecations. | Amazon API Gateway API Portal (AWS); Azure API Center (Azure); Apigee API hub (GCP); Backstage.io, Apicurio Registry (Open Source / Other) |
 | **Service Registry** | A runtime registry that manages active services, their endpoints, states, metadata, and dynamic routing configurations. | AWS Cloud Map (AWS); Azure Resource Graph (Azure); GCP Service Directory (GCP); Eureka, Consul (Open Source / Other) |
 
 ### Security Layer
